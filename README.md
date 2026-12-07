@@ -47,7 +47,7 @@ Hiworks Messenger의 Socket.IO 기반 통신 프로토콜 역공학을 통한 �
 **수상일**  
 2026-10-28
 
-</td><td width="180" align="center" valign="middle"><img src="./award/DD.jpg" width="140" alt="최우수 정보보호학회장상 상장"></td></tr></table>
+</td><td width="180" align="center" valign="middle"><a href="./award/DD.jpg"><img src="./award/DD.jpg" width="140" alt="최우수 정보보호학회장상 상장"></a><br><sub><a href="./award/DD.jpg">이미지 확대 ↗</a></sub></td></tr></table>
 
 <table width="760"><tr><td width="580" valign="top">
 
@@ -66,7 +66,7 @@ Hiworks Messenger의 Socket.IO 기반 통신 프로토콜 역공학을 통한 �
 **수상일**  
 2026-09-15
 
-</td><td width="180" align="center" valign="middle"><img src="./award/kca2.jpg" width="140" alt="한국방송통신전파진흥원장상 상장"></td></tr></table>
+</td><td width="180" align="center" valign="middle"><a href="./award/kca2.jpg"><img src="./award/kca2.jpg" width="140" alt="한국방송통신전파진흥원장상 상장"></a><br><sub><a href="./award/kca2.jpg">이미지 확대 ↗</a></sub></td></tr></table>
 
 <table width="760"><tr><td width="580" valign="top">
 
@@ -84,7 +84,7 @@ Windows MacOS 환경에서의 Google Drive 내부 API 재구성 기반 선택적
 **수상일**  
 2026-07-01
 
-</td><td width="180" align="center" valign="middle"><img src="./award/BU.jpg" width="140" alt="정보보호학회장상 상장"></td></tr></table>
+</td><td width="180" align="center" valign="middle"><a href="./award/BU.jpg"><img src="./award/BU.jpg" width="140" alt="정보보호학회장상 상장"></a><br><sub><a href="./award/BU.jpg">이미지 확대 ↗</a></sub></td></tr></table>
 
 <table width="760"><tr><td width="580" valign="top">
 
@@ -102,7 +102,7 @@ An API-based cloud forensics framework for collaboration tools: A case study of 
 **수상일**  
 2026-07-01
 
-</td><td width="180" align="center" valign="middle"><img src="./award/BU1.jpg" width="140" alt="부채널연구회장상 상장"></td></tr></table>
+</td><td width="180" align="center" valign="middle"><a href="./award/BU1.jpg"><img src="./award/BU1.jpg" width="140" alt="부채널연구회장상 상장"></a><br><sub><a href="./award/BU1.jpg">이미지 확대 ↗</a></sub></td></tr></table>
 
 ### ⭐ 2025
 
@@ -122,7 +122,7 @@ CLOVA Note API 기반 음성 포렌식 및 발화 분석 연구
 **수상일**  
 2025-11-27
 
-</td><td width="180" align="center" valign="middle"><img src="./award/JB.jpeg" width="140" alt="정보보호학회장상 · 우수논문 상장"></td></tr></table>
+</td><td width="180" align="center" valign="middle"><a href="./award/JB.jpeg"><img src="./award/JB.jpeg" width="140" alt="정보보호학회장상 · 우수논문 상장"></a><br><sub><a href="./award/JB.jpeg">이미지 확대 ↗</a></sub></td></tr></table>
 
 <table width="760"><tr><td width="580" valign="top">
 
@@ -140,7 +140,7 @@ CLOVA Note API 기반 음성 포렌식 및 발화 분석 연구
 **수상일**  
 2025-09-30
 
-</td><td width="180" align="center" valign="middle"><img src="./award/ETRI.jpeg" width="140" alt="한국전자통신연구원(ETRI) 원장상 상장"></td></tr></table>
+</td><td width="180" align="center" valign="middle"><a href="./award/ETRI.jpeg"><img src="./award/ETRI.jpeg" width="140" alt="한국전자통신연구원(ETRI) 원장상 상장"></a><br><sub><a href="./award/ETRI.jpeg">이미지 확대 ↗</a></sub></td></tr></table>
 
 <table width="760"><tr><td width="580" valign="top">
 
@@ -158,7 +158,7 @@ CLOVA Note API 기반 음성 포렌식 및 발화 분석 연구
 **수상일**  
 2025-09-23
 
-</td><td width="180" align="center" valign="middle"><img src="./award/FR.jpg" width="140" alt="한국포렌식학회 논문경진대회 · 은상 상장"></td></tr></table>
+</td><td width="180" align="center" valign="middle"><a href="./award/FR.jpg"><img src="./award/FR.jpg" width="140" alt="한국포렌식학회 논문경진대회 · 은상 상장"></a><br><sub><a href="./award/FR.jpg">이미지 확대 ↗</a></sub></td></tr></table>
 
 <table width="760"><tr><td width="580" valign="top">
 
@@ -177,7 +177,7 @@ Wrtn API 재구성에 기반한 생성형 AI 대화 기록물 포렌식 수집�
 **수상일**  
 2025-09-18
 
-</td><td width="180" align="center" valign="middle"><img src="./award/KCA.jpeg" width="140" alt="한국방송통신전파진흥원장상(KCA) · 우수논문 상장"></td></tr></table>
+</td><td width="180" align="center" valign="middle"><a href="./award/KCA.jpeg"><img src="./award/KCA.jpeg" width="140" alt="한국방송통신전파진흥원장상(KCA) · 우수논문 상장"></a><br><sub><a href="./award/KCA.jpeg">이미지 확대 ↗</a></sub></td></tr></table>
 
 <table width="760"><tr><td width="580" valign="top">
 
@@ -195,7 +195,7 @@ Wrtn API 재구성에 기반한 생성형 AI 대화 기록물 포렌식 수집�
 **수상일**  
 2025-09-18
 
-</td><td width="180" align="center" valign="middle"><img src="./award/HN.jpeg" width="140" alt="우수논문상 (호남지부) 상장"></td></tr></table>
+</td><td width="180" align="center" valign="middle"><a href="./award/HN.jpeg"><img src="./award/HN.jpeg" width="140" alt="우수논문상 (호남지부) 상장"></a><br><sub><a href="./award/HN.jpeg">이미지 확대 ↗</a></sub></td></tr></table>
 
 ---
 
@@ -271,7 +271,7 @@ Wrtn API 재구성에 기반한 생성형 AI 대화 기록물 포렌식 수집�
 
 확인된 취약점은 **한국인터넷진흥원(KISA)에 제보**하였으며, 이후 서비스 제공사의 보안 조치를 통해 **관련 취약점의 패치가 완료되었습니다.**
 
-</td><td width="180" align="center" valign="middle"><img src="./award/b1.png" width="140" alt="메신저 접근통제 취약점 관련 이미지"></td></tr></table>
+</td><td width="180" align="center" valign="middle"><a href="./award/b1.png"><img src="./award/b1.png" width="140" alt="메신저 접근통제 취약점 관련 이미지"></a><br><sub><a href="./award/b1.png">이미지 확대 ↗</a></sub></td></tr></table>
 
 ---
 
@@ -296,7 +296,7 @@ Forensic Science International: Digital Investigation · Vol. 59 · 2026
 **논문 링크**  
 <a href="https://www.sciencedirect.com/science/article/pii/S2666281726002003?dgcid=coauthor">논문 보기 ↗</a>
 
-</td><td width="180" align="center" valign="middle"><a href="https://www.sciencedirect.com/science/article/pii/S2666281726002003?dgcid=coauthor"><img src="./award/we.png" width="140" alt="논문 첫 페이지"></a></td></tr></table>
+</td><td width="180" align="center" valign="middle"><a href="./award/we.png"><img src="./award/we.png" width="140" alt="논문 첫 페이지"></a><br><sub><a href="./award/we.png">이미지 확대 ↗</a></sub></td></tr></table>
 
 <table width="760"><tr><td width="580" valign="top">
 
@@ -312,7 +312,7 @@ Forensic Science International: Digital Investigation · Vol. 58 · 2026
 **논문 링크**  
 <a href="https://www.sciencedirect.com/science/article/abs/pii/S2666281726001526">논문 보기 ↗</a>
 
-</td><td width="180" align="center" valign="middle"><a href="https://www.sciencedirect.com/science/article/abs/pii/S2666281726001526"><img src="./award/a5.png" width="140" alt="논문 첫 페이지"></a></td></tr></table>
+</td><td width="180" align="center" valign="middle"><a href="./award/a5.png"><img src="./award/a5.png" width="140" alt="논문 첫 페이지"></a><br><sub><a href="./award/a5.png">이미지 확대 ↗</a></sub></td></tr></table>
 
 ### Domestic Journals
 
@@ -332,7 +332,7 @@ Forensic Science International: Digital Investigation · Vol. 58 · 2026
 **논문 링크**  
 <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12942138">논문 보기 ↗</a>
 
-</td><td width="180" align="center" valign="middle"><a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12942138"><img src="./award/a4.png" width="140" alt="논문 첫 페이지"></a></td></tr></table>
+</td><td width="180" align="center" valign="middle"><a href="./award/a4.png"><img src="./award/a4.png" width="140" alt="논문 첫 페이지"></a><br><sub><a href="./award/a4.png">이미지 확대 ↗</a></sub></td></tr></table>
 
 <table width="760"><tr><td width="580" valign="top">
 
@@ -348,7 +348,7 @@ Forensic Science International: Digital Investigation · Vol. 58 · 2026
 **논문 링크**  
 <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12904434">논문 보기 ↗</a>
 
-</td><td width="180" align="center" valign="middle"><a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12904434"><img src="./award/a3.png" width="140" alt="논문 첫 페이지"></a></td></tr></table>
+</td><td width="180" align="center" valign="middle"><a href="./award/a3.png"><img src="./award/a3.png" width="140" alt="논문 첫 페이지"></a><br><sub><a href="./award/a3.png">이미지 확대 ↗</a></sub></td></tr></table>
 
 <table width="760"><tr><td width="580" valign="top">
 
@@ -364,7 +364,7 @@ Forensic Science International: Digital Investigation · Vol. 58 · 2026
 **논문 링크**  
 <a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003331390">논문 보기 ↗</a>
 
-</td><td width="180" align="center" valign="middle"><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003331390"><img src="./award/a2.png" width="140" alt="논문 첫 페이지"></a></td></tr></table>
+</td><td width="180" align="center" valign="middle"><a href="./award/a2.png"><img src="./award/a2.png" width="140" alt="논문 첫 페이지"></a><br><sub><a href="./award/a2.png">이미지 확대 ↗</a></sub></td></tr></table>
 
 <table width="760"><tr><td width="580" valign="top">
 
@@ -380,7 +380,7 @@ Forensic Science International: Digital Investigation · Vol. 58 · 2026
 **논문 링크**  
 <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12585942">논문 보기 ↗</a>
 
-</td><td width="180" align="center" valign="middle"><a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12585942"><img src="./award/a6.png" width="140" alt="NAVER MYBOX 논문 첫 페이지"></a></td></tr></table>
+</td><td width="180" align="center" valign="middle"><a href="./award/a6.png"><img src="./award/a6.png" width="140" alt="NAVER MYBOX 논문 첫 페이지"></a><br><sub><a href="./award/a6.png">이미지 확대 ↗</a></sub></td></tr></table>
 
 #### ⭐ 2025
 
@@ -398,7 +398,7 @@ Forensic Science International: Digital Investigation · Vol. 58 · 2026
 **논문 링크**  
 <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12547751">논문 보기 ↗</a>
 
-</td><td width="180" align="center" valign="middle"><a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12547751"><img src="./award/a1.png" width="140" alt="논문 첫 페이지"></a></td></tr></table>
+</td><td width="180" align="center" valign="middle"><a href="./award/a1.png"><img src="./award/a1.png" width="140" alt="논문 첫 페이지"></a><br><sub><a href="./award/a1.png">이미지 확대 ↗</a></sub></td></tr></table>
 
 ---
 

@@ -66,7 +66,7 @@ Hiworks Messenger의 Socket.IO 기반 통신 프로토콜 역공학을 통한 �
 **수상일**  
 2026-09-15
 
-</td><td width="180" align="center" valign="middle"><img src="./award/2026_01.jpg" width="140" alt="한국방송통신전파진흥원장상 상장"></td></tr></table>
+</td><td width="180" align="center" valign="middle"><img src="./award/kca2.jpg" width="140" alt="한국방송통신전파진흥원장상 상장"></td></tr></table>
 
 <table width="760"><tr><td width="580" valign="top">
 

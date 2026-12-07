@@ -9,7 +9,7 @@
 
 <br>
 
-<a href="#honors-awards"><img src="https://img.shields.io/badge/✦_ACADEMIC_AWARDS-9-9B83DB?style=flat-square&labelColor=101020" alt="Academic Awards 9"></a> <a href="#conference-presentations"><img src="https://img.shields.io/badge/✦_CONFERENCE_PAPERS-20-7BC8E9?style=flat-square&labelColor=101020" alt="Conference Papers 20"></a> <a href="#publications"><img src="https://img.shields.io/badge/✦_JOURNAL_ARTICLES-6-F5A9C6?style=flat-square&labelColor=101020" alt="Journal Articles 6"></a>
+<a href="#honors-awards"><img src="https://img.shields.io/badge/✦_ACADEMIC_AWARDS-9-9B83DB?style=flat-square&labelColor=101020" alt="Academic Awards 9"></a> <a href="#conference-presentations"><img src="https://img.shields.io/badge/✦_CONFERENCE_PAPERS-20-7BC8E9?style=flat-square&labelColor=101020" alt="Conference Papers 20"></a> <a href="#publications"><img src="https://img.shields.io/badge/✦_JOURNAL_ARTICLES-7-F5A9C6?style=flat-square&labelColor=101020" alt="Journal Articles 7"></a>
 
 <sub>🌙 · ✦ · 🪐 · ✧ · ⭐</sub>
 
@@ -281,6 +281,22 @@ Wrtn API 재구성에 기반한 생성형 AI 대화 기록물 포렌식 수집�
 ### International Journal
 
 #### 🌙 2026
+
+<table width="760"><tr><td width="580" valign="top">
+
+**제목**  
+WeDrive forensics: Acquisition and decryption of cloud files from Tencent WeCom’s cloud storage
+
+**저자**  
+Hangyeol Kim, Dabin We, Dongin Kim, Daehwan Kim, Kyuyoung Jang, Wonseok An, <b>Jongyun Choi</b>, Minseok Shin, Myungseo Park
+
+**학회**  
+Forensic Science International: Digital Investigation · Vol. 59 · 2026
+
+**논문 링크**  
+<a href="https://www.sciencedirect.com/science/article/pii/S2666281726002003?dgcid=coauthor">논문 보기 ↗</a>
+
+</td><td width="180" align="center" valign="middle"><a href="https://www.sciencedirect.com/science/article/pii/S2666281726002003?dgcid=coauthor"><img src="./award/we.png" width="140" alt="논문 첫 페이지"></a></td></tr></table>
 
 <table width="760"><tr><td width="580" valign="top">
 

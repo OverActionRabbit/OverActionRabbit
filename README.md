@@ -94,7 +94,7 @@ Windows MacOS 환경에서의 Google Drive 내부 API 재구성 기반 선택적
 2026 부채널정보분석경진대회 워크샵
 
 **논문**  
-An API-based cloud forensics framework for collaboration tools: A case study of slack
+Beyond the Local Artifact: Cloud-API Driven Forensics for Collaboration Tools
 
 **수상자 / 저자**  
 김한결, 위다빈, <b>최종윤</b>, 박명서
